@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida y Chocolate | Menú</title>
+    <style>
+        :root {
+            --dark-chocolate: #1a0f0a;
+            --milk-chocolate: #3d2b1f;
+            --gold-accent: #c5a059;
+            --cream: #f4f1ea;
+            --text-light: #ffffff;
+        }
+
+        body { 
+            margin: 0; 
+            padding: 0; 
+            background-color: var(--dark-chocolate); 
+            font-family: 'Georgia', serif; /* Un toque más clásico y elegante */
+            color: var(--text-light);
+        }
+
+        header {
+            padding: 60px 20px 40px;
+            text-align: center;
+            background: linear-gradient(to bottom, #2a1a12, var(--dark-chocolate));
+        }
+
+        .logo-text {
+            font-size: 3rem;
+            margin: 0;
+            font-weight: 400;
+            letter-spacing: 4px;
+            color: var(--gold-accent);
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-style: italic;
+            opacity: 0.8;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        /* Contenedor Responsivo */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 20px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Tarjetas de Menú */
+        .menu-card {
+            background-color: var(--milk-chocolate);
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: all 0.4s ease;
+        }
+
+        .menu-card:hover {
+            transform: scale(1.02);
+            border-color: var(--gold-accent);
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: grayscale(20%); /* Estilo visual cohesivo */
+            transition: 0.4s;
+        }
+
+        .menu-card:hover img {
+            filter: grayscale(0%);
+        }
+
+        .footer {
+            padding: 60px 20px;
+            text-align: center;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            color: var(--gold-accent);
+            text-transform: uppercase;
+        }
+
+        /* Media Queries para móviles */
+        @media (max-width: 600px) {
+            .logo-text { font-size: 2rem; }
+            .menu-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="logo-text">Vida y Chocolate</h1>
+        <div class="subtitle">Experiencias que endulzan el alma</div>
+    </header>
+   
+    <main class="menu-grid">
+        <div class="menu-card">
+            <img src="imagenesMenu/img1.jpeg" alt="Desayunos">
+        </div>
+        <div class="menu-card">
+            <img src="imagenesMenu/img2.jpeg" alt="Comidas">
+        </div>
+        <div class="menu-card">
+            <img src="imagenesMenu/img3.jpeg" alt="Nuestra Repostería">
+        </div>
+        <div class="menu-card">
+            <img src="imagenesMenu/img4.jpeg" alt="Bebidas Calientes">
+        </div>
+    </main>
+
+    <footer class="footer">
+        &mdash; Vida y Chocolate 2026 &mdash;
+    </footer>
+
+</body>
+</html>
